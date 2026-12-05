@@ -1,7 +1,7 @@
 cask "workbench" do
-  version "2026.11.7"
-  sha256 "b5521898afbe8ee2379db8359251a98fd5340ae9f5ab89ec17eaf374e8b101cf"
-  url "https://updates.r26d.dev/apps/workbench/releases/2026.11.7/macos/arm64/dmg/Workbench_2026.11.7_aarch64.dmg"
+  version "2026.12.1"
+  sha256 "39e2168fb2f72a61ed0c16ce94bcb30f0b0fad4a379e9fd0ac9ec4939182fc07"
+  url "https://updates.r26d.dev/apps/workbench/releases/2026.12.1/macos/arm64/dmg/Workbench_2026.12.1_aarch64.dmg"
 
   name "Workbench"
   desc "Desktop harness for AI driven software development"

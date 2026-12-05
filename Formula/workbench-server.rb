@@ -1,15 +1,15 @@
 class WorkbenchServer < Formula
   desc "Headless Workbench backend for remote access"
   homepage "https://workbench.r26d.dev"
-  version "2026.11.7"
+  version "2026.12.1"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://updates.r26d.dev/apps/workbench/releases/2026.11.7/macos/arm64/tarball/workbench-server-2026.11.7-macos-arm64.tar.gz"
-    sha256 "72552a85837f3acc7f7515ed15891bd4a2d49083fa83f8d83dc90c95ec01d948"
+    url "https://updates.r26d.dev/apps/workbench/releases/2026.12.1/macos/arm64/tarball/workbench-server-2026.12.1-macos-arm64.tar.gz"
+    sha256 "5b3d92a26cfd7d6ae287a63eaf647786cef61ae909e85be6dc58d6a06b549f32"
   else
-    url "https://updates.r26d.dev/apps/workbench/releases/2026.11.7/macos/amd64/tarball/workbench-server-2026.11.7-macos-amd64.tar.gz"
-    sha256 "04897230925c098654863cafccb21e20686f719a1b6241ffed2aa428b1af8fc2"
+    url "https://updates.r26d.dev/apps/workbench/releases/2026.12.1/macos/amd64/tarball/workbench-server-2026.12.1-macos-amd64.tar.gz"
+    sha256 "a541fd25d4608e2cc02c62c0a49609feb48cfb1c7f0357cafb6a765a81713395"
   end
 
   depends_on "r26d/tap/workbench-cli"
